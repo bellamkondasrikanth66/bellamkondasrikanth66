@@ -12,9 +12,36 @@ I'm a Software Engineer specializing in the intersection of **Full-Stack Develop
 
 ### 🛠️ My Tech Stack
 
+**Languages**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,vue,nodejs,cpp,go,aws,gcp,docker,kubernetes,postgres,git" />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,ts,js,py" />
 </p>
+
+**Backend & Messaging**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,graphql,kafka,rabbitmq" />
+</p>
+
+**Frontend & Testing**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,angular,reactivex,lit,jest" />
+</p>
+
+**Databases & Search**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,cassandra,redis,elasticsearch" />
+</p>
+
+**Cloud, DevOps & Observability**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,jenkins,githubactions,gitlab,prometheus,grafana,git" />
+</p>
+
+**Beyond the Icons**
+- **Architecture:** Microservices, Event-Driven Architecture, DDD, Saga, Outbox Pattern, Circuit Breaker (Resilience4j), API Gateway, BFF
+- **AI:** Spring AI, AWS Bedrock (Claude), Agentic AI, MCP, RAG, Tool Calling, pgvector Embeddings, LLM Evaluation
+- **Security & Testing:** Spring Security, OAuth2/OIDC, JWT, OWASP Top 10, JUnit 5, Mockito, Testcontainers, Playwright, SonarQube
+- **Domains:** Fintech (Card Authorization, PCI DSS), SaaS (Multi-Tenant Billing), Healthcare (HL7/FHIR, X12 EDI, HIPAA), E-commerce
 
 ### 📊 GitHub Stats
 
