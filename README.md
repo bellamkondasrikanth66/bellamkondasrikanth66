@@ -45,8 +45,7 @@ I'm a Software Engineer specializing in the intersection of **Full-Stack Develop
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=bellamkondasrikanth66&show_icons=true&theme=dracula&hide_border=true" height="165" /> -->
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bellamkondasrikanth66&layout=compact&langs_count=8&theme=dracula&hide_border=true" height="165" />
 </p>
 
