@@ -27,7 +27,7 @@ I'm a Software Engineer who builds **scalable, event-driven systems with Java an
 
 **Backend & Messaging**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,graphql,kafka,rabbitmq" />
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,django,fastapi,graphql,kafka,rabbitmq" />
 </p>
 
 **Frontend & Testing**
